@@ -19,7 +19,7 @@ The original test has JPEG genuine images and PNG generated images. The 100,000-
 - `server_code/`: supporting modules with their original server directory layout.
 - `ref_expand_v20/results/seed*/models.joblib`: the three accepted real-only predictors, SHA-256 checked against the server originals.
 - `ref_expand_v20/scores/`, `ref_expand_v20/*.json`: predictions, fixed sample manifests, calibration selections, and independent checks.
-- `pe_finetune_v22/`: code and score arrays for the rejected fine-tuning diagnostic. Its 148 MB rejected checkpoint is omitted.
+- `pe_finetune_v22/`: code and score arrays for the rejected fine-tuning diagnostic. Its 148 MB rejected checkpoint is stored separately as a [Release asset](https://github.com/Ginth123/saysee-pe-genimage-archive/releases/tag/pe-archive-2026-12-08), SHA-256 `ea10fce8160f2a9d2c44f55b045a857a8e378374219f34bf65efeab4198153a7`.
 - `MANIFEST.json`: sizes and SHA-256 digests of archived files, plus the original PE checkpoint hash.
 
 All 25 included Python files were SHA-256 matched against the corresponding scripts on the experiment server before archiving.
