@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "test_images": 100000,
+  "reference_images": 24000,
+  "added_images": 16000,
+  "source_counts": {
+    "GenImage_SD14_train_real": 8000,
+    "GenImage_ADM_train_real": 4000,
+    "GenImage_BigGAN_train_real": 4000,
+    "GenImage_SDv1.5_train_real": 4000,
+    "GenImage_Wukong_train_real": 4000
+  },
+  "source_id_overlap": 0,
+  "basename_overlap": 0,
+  "sha256_overlap": 0,
+  "dhash_hamming_le_2_overlap": 0,
+  "test_real_fake_balance_by_generator": true,
+  "reference_manifest_sha256": "788fc3c76f69317e5f17d85260beb7e32f6c3c47033fca759e2a941df849e5fc",
+  "test_manifest_sha256": "4eb9b83125adefdf3cf011fff4ff140efc8e7f5098dd2dd649c33d06662f742a"
+}

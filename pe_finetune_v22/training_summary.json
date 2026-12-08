@@ -1,0 +1,38 @@
+{
+  "complete": true,
+  "baseline_validation_loss": 0.4508637014776468,
+  "best_validation_loss": 0.4248842619359493,
+  "best_epoch": 4,
+  "validation_improvement": 0.025979439541697513,
+  "history": [
+    {
+      "epoch": 0,
+      "real_validation_loss": 0.4508637014776468,
+      "mean_feature_drift": 0.0007821729996067006
+    },
+    {
+      "epoch": 1,
+      "real_validation_loss": 0.4347519863396883,
+      "mean_feature_drift": 0.0067556004883954305
+    },
+    {
+      "epoch": 2,
+      "real_validation_loss": 0.43034904953092334,
+      "mean_feature_drift": 0.008061683701816947
+    },
+    {
+      "epoch": 3,
+      "real_validation_loss": 0.4272705685347319,
+      "mean_feature_drift": 0.008948234119452536
+    },
+    {
+      "epoch": 4,
+      "real_validation_loss": 0.4248842619359493,
+      "mean_feature_drift": 0.009742018475662917
+    }
+  ],
+  "acceptable_checkpoint": true,
+  "architecture_unchanged": true,
+  "real_only": true,
+  "feature_drift_bound": 0.02
+}

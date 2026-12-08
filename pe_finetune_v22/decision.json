@@ -1,0 +1,13 @@
+{
+  "status": "rejected_for_use",
+  "reason": "The fine-tuned PE last-block pilot reduced AUROC, AP, Acc and bAcc on both original and paired JPEG95 images compared with the frozen PE arm using identical identities and real-only fits.",
+  "full_100k_evaluation_candidate": false,
+  "current_accepted_version": "ref_expand_v20",
+  "fine_tuned_checkpoint_kept_isolated_for_research": true,
+  "original_PE_checkpoint_replaced": false,
+  "evidence": [
+    "pilot_summary.json",
+    "independent_verification.json",
+    "../pe_ref_expand_v20/independent_metrics_verification.json"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "core": "frozen PE-Core-G14-448, traditional four-step Gaussian blur-to-clear, unchanged two-layer real-only predictor",
+  "reference_real_count": 24000,
+  "source_counts": {
+    "GenImage_ADM_train_real": 4000,
+    "GenImage_BigGAN_train_real": 4000,
+    "GenImage_SD14_train_real": 8000,
+    "GenImage_SDv1.5_train_real": 4000,
+    "GenImage_Wukong_train_real": 4000
+  },
+  "training_config": {
+    "name": "huber_1024",
+    "loss": "huber",
+    "beta": 0.5,
+    "width": 1024,
+    "mode": "stage",
+    "lr": 0.0001,
+    "wd": 0.001,
+    "dropout": 0.05
+  },
+  "selection": "Fixed Huber1024 configuration chosen before 24k data and any new benchmark evaluation",
+  "fit": "Three seeded source-group splits; no generated images in training, normalization or calibration",
+  "threshold": "Real-only independent 5% FPR quantile; 1% and 10% auxiliary",
+  "metric": "Report AUROC, AP, Acc, bAcc, real FPR and fake recall; Acc equals bAcc for each balanced GenImage stratum",
+  "test": "Original GenImage 100k, already exposed in prior optimization; developmental",
+  "caveat": "Original real test JPEG vs generated test PNG; paired codec control reported separately"
+}

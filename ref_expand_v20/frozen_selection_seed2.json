@@ -1,0 +1,37 @@
+{
+  "seed": 2,
+  "config": {
+    "name": "huber_1024",
+    "loss": "huber",
+    "beta": 0.5,
+    "width": 1024,
+    "mode": "stage",
+    "lr": 0.0001,
+    "wd": 0.001,
+    "dropout": 0.05
+  },
+  "split_counts": {
+    "train": 14409,
+    "validation": 2350,
+    "distribution": 3669,
+    "threshold": 3572
+  },
+  "real_validation_mae": 0.6511229276657104,
+  "best_epoch": 32,
+  "training_seconds": 24.059216791996732,
+  "training_device": "cuda",
+  "thresholds": {
+    "0.01": 2.095803965145793,
+    "0.05": 1.6350798794005177,
+    "0.1": 1.3866951272249786
+  },
+  "gpu_cpu_control": {
+    "max_absolute_error": 1.4551915228366852e-11,
+    "max_relative_error": 2.9164462489461584e-07,
+    "device": "cuda"
+  },
+  "resource_events": [],
+  "model_sha256": "ab48049411be9afbdd785be06b5dd789eb3648be319406ec870231104697349c",
+  "real_only": true,
+  "test_labels_used": false
+}

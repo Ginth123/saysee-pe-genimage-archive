@@ -1,0 +1,18 @@
+{
+  "complete": true,
+  "old_real": 8000,
+  "added_real": 16000,
+  "total_real": 24000,
+  "test_images": 100000,
+  "families": {
+    "ADM": 4000,
+    "BigGAN": 4000,
+    "SDv1.5": 4000,
+    "Wukong": 4000
+  },
+  "excluded_by": "source basename, SHA256 and 64-bit dHash Hamming <=2",
+  "reference_overlap_checked": true,
+  "labels_or_scores_used_for_selection": false,
+  "test_manifest_sha256": "4eb9b83125adefdf3cf011fff4ff140efc8e7f5098dd2dd649c33d06662f742a",
+  "real_manifest_sha256": "788fc3c76f69317e5f17d85260beb7e32f6c3c47033fca759e2a941df849e5fc"
+}

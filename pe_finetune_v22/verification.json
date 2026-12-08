@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "selection_sha256": "3920a23ab291132e139cb201fe039f025c894f4fa77de5715320e76d93b950a0",
+  "model_freeze_sha256": "f989de1fb61cd105205793a577a4f220a72fb16b8b2be84d5613fcde86aabf4c",
+  "original_PE_checkpoint_untouched": true,
+  "classifier_labels_used_after_freeze": true,
+  "source_population": 1024
+}

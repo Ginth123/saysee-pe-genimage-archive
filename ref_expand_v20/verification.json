@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "original_test_manifest_sha256": "4eb9b83125adefdf3cf011fff4ff140efc8e7f5098dd2dd649c33d06662f742a",
+  "reference_manifest_sha256": "788fc3c76f69317e5f17d85260beb7e32f6c3c47033fca759e2a941df849e5fc",
+  "model_freeze_sha256": "89a3653b3a6e3de502b8048697cd4917a9dd01aade0eb4dd23bc5e0ce574f656",
+  "all_test_access_after_model_freeze": true,
+  "real_only_training": true,
+  "threshold_from_independent_real_partition": true
+}

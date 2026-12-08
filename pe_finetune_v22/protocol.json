@@ -1,0 +1,18 @@
+{
+  "predeclared_sigmas": [
+    0.8
+  ],
+  "trainable": "Only existing final visual Transformer block of PE-Core-G14-448",
+  "frozen": "First 49 visual blocks, PE pooling/projection and text tower; v20 real-only predictor used solely as a training objective",
+  "genuine_train": 320,
+  "genuine_validation": 80,
+  "downstream_genuine": 2000,
+  "epochs": 4,
+  "learning_rate": 1e-06,
+  "anchor_weight": 100.0,
+  "max_validation_feature_drift": 0.02,
+  "selection": "Lowest real-only validation blur-to-clear residual subject to drift bound",
+  "test_images_used_for_weights": 0,
+  "generated_images_used_for_weights": 0,
+  "original_PE_checkpoint_sha256": "516a20fb30394cc8080344c32d7e49e0e575cf2c6d141977207bf94b3bec192f"
+}

@@ -1,0 +1,9 @@
+{
+  "complete": true,
+  "model_sha256": {
+    "0": "04aec9670ac7a5a40a8fcc9440e50b39783454a79d0c56d315d835ca38ac6e21",
+    "1": "58cc8b5e381975d2404eb06bc04024ff17c7569ff937682c779ec1f3cd334456",
+    "2": "ab48049411be9afbdd785be06b5dd789eb3648be319406ec870231104697349c"
+  },
+  "reference_manifest_sha256": "788fc3c76f69317e5f17d85260beb7e32f6c3c47033fca759e2a941df849e5fc"
+}
